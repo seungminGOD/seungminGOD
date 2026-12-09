@@ -227,7 +227,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 🎮 **Owned Games** : 296
 
-⏰ **Total Playtime** : 8747.3 hrs
+⏰ **Total Playtime** : 8750.5 hrs
 
 🔥 **Currently Playing** : None
 
@@ -235,7 +235,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ### 🔥 Recently Played
 
-- Red Dead Redemption 2 (29.6 hrs / 2 weeks)
+- Red Dead Redemption 2 (28.9 hrs / 2 weeks)
 - World of Tanks (18.7 hrs / 2 weeks)
 - Horizon Walker (0.1 hrs / 2 weeks)
 
