@@ -227,7 +227,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 🎮 **Owned Games** : 296
 
-⏰ **Total Playtime** : 8754.8 hrs
+⏰ **Total Playtime** : 8756.1 hrs
 
 🔥 **Currently Playing** : None
 
@@ -236,9 +236,10 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 ### 🔥 Recently Played
 
 - Red Dead Redemption 2 (17.0 hrs / 2 weeks)
-- World of Tanks (13.3 hrs / 2 weeks)
+- World of Tanks (9.9 hrs / 2 weeks)
+- SCP: Secret Laboratory (2.1 hrs / 2 weeks)
 - SCP – Containment Breach (1.0 hrs / 2 weeks)
-- SCP: Secret Laboratory (0.9 hrs / 2 weeks)
+- Hunt: Showdown 1896 (0.1 hrs / 2 weeks)
 - Horizon Walker (0.1 hrs / 2 weeks)
 
 ---
@@ -247,7 +248,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 1. Tom Clancy's Rainbow Six Siege - 1321.6 hrs
 2. Grand Theft Auto V Legacy - 1278.2 hrs
-3. Hunt: Showdown 1896 - 992.5 hrs
+3. Hunt: Showdown 1896 - 992.6 hrs
 4. Garry's Mod - 676.0 hrs
 5. Grand Theft Auto IV: The Complete Edition - 332.2 hrs
 <!-- STEAM-END -->
