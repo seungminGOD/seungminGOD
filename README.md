@@ -216,18 +216,18 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 <!-- STEAM-START -->
 <a href="https://steamcommunity.com/profiles/76561198035491721/">
-<img width="120" src="https://avatars.steamstatic.com/85da7f0a398a98df749bbd916f2e928e10e1af08_full.jpg"/>
+<img width="120" src="https://avatars.steamstatic.com/d426756b70ce335736e8b356d7190681e7c39e53_full.jpg"/>
 </a>
 
-## kangga7
+## kangga
 
-🟢 **Status** : 🟢 Online
+🟢 **Status** : 🟡 Away
 
 🎖 **Steam Level** : 53
 
 🎮 **Owned Games** : 296
 
-⏰ **Total Playtime** : 8764.6 hrs
+⏰ **Total Playtime** : 8769.0 hrs
 
 🔥 **Currently Playing** : Hunt: Showdown 1896
 
@@ -235,9 +235,9 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ### 🔥 Recently Played
 
-- Red Dead Redemption 2 (12.1 hrs / 2 weeks)
-- SCP: Secret Laboratory (5.9 hrs / 2 weeks)
-- Hunt: Showdown 1896 (4.3 hrs / 2 weeks)
+- Red Dead Redemption 2 (10.0 hrs / 2 weeks)
+- Hunt: Showdown 1896 (8.2 hrs / 2 weeks)
+- SCP: Secret Laboratory (6.4 hrs / 2 weeks)
 - World of Tanks (1.9 hrs / 2 weeks)
 - SCP – Containment Breach (1.0 hrs / 2 weeks)
 - Horizon Walker (0.0 hrs / 2 weeks)
@@ -248,7 +248,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 1. Tom Clancy's Rainbow Six Siege - 1321.6 hrs
 2. Grand Theft Auto V Legacy - 1278.2 hrs
-3. Hunt: Showdown 1896 - 996.9 hrs
+3. Hunt: Showdown 1896 - 1000.8 hrs
 4. Garry's Mod - 676.0 hrs
 5. Grand Theft Auto IV: The Complete Edition - 332.2 hrs
 <!-- STEAM-END -->
