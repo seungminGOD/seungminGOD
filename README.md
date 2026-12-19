@@ -221,7 +221,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ## kangga7
 
-🟢 **Status** : ⚫ Offline
+🟢 **Status** : 🟢 Online
 
 🎖 **Steam Level** : 53
 
@@ -229,13 +229,13 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ⏰ **Total Playtime** : 8764.6 hrs
 
-🔥 **Currently Playing** : None
+🔥 **Currently Playing** : Hunt: Showdown 1896
 
 ---
 
 ### 🔥 Recently Played
 
-- Red Dead Redemption 2 (12.5 hrs / 2 weeks)
+- Red Dead Redemption 2 (12.1 hrs / 2 weeks)
 - SCP: Secret Laboratory (5.9 hrs / 2 weeks)
 - Hunt: Showdown 1896 (4.3 hrs / 2 weeks)
 - World of Tanks (1.9 hrs / 2 weeks)
