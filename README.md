@@ -238,10 +238,9 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 - Hunt: Showdown 1896 (10.3 hrs / 2 weeks)
 - SCP: Secret Laboratory (7.8 hrs / 2 weeks)
 - Red Dead Redemption 2 (7.8 hrs / 2 weeks)
-- World of Tanks (1.9 hrs / 2 weeks)
+- World of Tanks (1.7 hrs / 2 weeks)
 - SCP – Containment Breach (1.0 hrs / 2 weeks)
 - Project Zomboid (0.4 hrs / 2 weeks)
-- Horizon Walker (0.0 hrs / 2 weeks)
 
 ---
 
