@@ -221,13 +221,13 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ## kangga
 
-🟢 **Status** : ⚫ Offline
+🟢 **Status** : 🟢 Online
 
 🎖 **Steam Level** : 53
 
 🎮 **Owned Games** : 296
 
-⏰ **Total Playtime** : 8776.2 hrs
+⏰ **Total Playtime** : 8777.9 hrs
 
 🔥 **Currently Playing** : None
 
@@ -235,7 +235,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ### 🔥 Recently Played
 
-- Hunt: Showdown 1896 (12.4 hrs / 2 weeks)
+- Hunt: Showdown 1896 (14.1 hrs / 2 weeks)
 - SCP: Secret Laboratory (8.4 hrs / 2 weeks)
 - World of Tanks (1.3 hrs / 2 weeks)
 - Project Zomboid (0.9 hrs / 2 weeks)
@@ -247,7 +247,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 1. Tom Clancy's Rainbow Six Siege - 1321.6 hrs
 2. Grand Theft Auto V Legacy - 1278.2 hrs
-3. Hunt: Showdown 1896 - 1004.9 hrs
+3. Hunt: Showdown 1896 - 1006.6 hrs
 4. Garry's Mod - 676.0 hrs
 5. Grand Theft Auto IV: The Complete Edition - 332.2 hrs
 <!-- STEAM-END -->
