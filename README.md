@@ -239,7 +239,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 - SCP: Secret Laboratory (9.8 hrs / 2 weeks)
 - Tom Clancy's Rainbow Six Siege (1.2 hrs / 2 weeks)
 - Project Zomboid (0.9 hrs / 2 weeks)
-- World of Tanks (0.9 hrs / 2 weeks)
+- World of Tanks (0.4 hrs / 2 weeks)
 - Horizon Walker (0.1 hrs / 2 weeks)
 
 ---
