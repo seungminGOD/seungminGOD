@@ -235,7 +235,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ### 🔥 Recently Played
 
-- Hunt: Showdown 1896 (17.6 hrs / 2 weeks)
+- Hunt: Showdown 1896 (17.5 hrs / 2 weeks)
 - SCP: Secret Laboratory (9.0 hrs / 2 weeks)
 - Tom Clancy's Rainbow Six Siege (1.5 hrs / 2 weeks)
 - Project Zomboid (0.9 hrs / 2 weeks)
