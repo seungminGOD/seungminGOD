@@ -221,7 +221,7 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ## kangga
 
-🟢 **Status** : ⚫ Offline
+🟢 **Status** : 🟢 Online
 
 🎖 **Steam Level** : 53
 
@@ -235,9 +235,9 @@ Git 및 GitHub를 활용한 코드 관리 방법을 학습하고 있습니다.
 
 ### 🔥 Recently Played
 
-- Hunt: Showdown 1896 (15.5 hrs / 2 weeks)
+- Hunt: Showdown 1896 (11.8 hrs / 2 weeks)
 - Tom Clancy's Rainbow Six Siege (8.5 hrs / 2 weeks)
-- SCP: Secret Laboratory (6.1 hrs / 2 weeks)
+- SCP: Secret Laboratory (4.8 hrs / 2 weeks)
 - Project Zomboid (0.9 hrs / 2 weeks)
 - Horizon Walker (0.1 hrs / 2 weeks)
 
